@@ -32,7 +32,12 @@ export default function RootLayout({
       <body
       className={outfit.className}
       >
-        <ClerkProvider>
+        <ClerkProvider
+          signInUrl="/sign-in"
+          signUpUrl="/sign-up"
+          afterSignInUrl="/"
+          afterSignUpUrl="/"
+        >
         <ConvexClientProvider>
           <Provider>
 
